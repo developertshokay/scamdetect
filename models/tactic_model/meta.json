@@ -1,0 +1,17 @@
+{
+  "model": "tfidf_lr",
+  "tactics": [
+    "urgency",
+    "threat",
+    "fake_reward",
+    "impersonation",
+    "suspicious_link",
+    "sensitive_info_request"
+  ],
+  "threshold": 0.5,
+  "rule_tactics": [
+    "urgency"
+  ],
+  "trained_on": "tactic_labels_claude.csv",
+  "n": 600
+}
